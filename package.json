@@ -1,0 +1,24 @@
+{
+  "name": "who-in-our-family",
+  "version": "1.0.0",
+  "description": "Online multiplayer funny family voting game",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "family",
+    "game",
+    "multiplayer",
+    "websocket",
+    "voting"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2",
+    "nanoid": "^5.1.5",
+    "ws": "^8.18.0"
+  }
+}
